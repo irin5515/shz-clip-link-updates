@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "productId": "shz-clip-link",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "channel": "beta",
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-06",
   "downloadUrl": "https://studiohanzan.gumroad.com/l/shz-clip-link",
-  "notes": "- Import PNG sequence button\n- PNG 시퀀스 가져오기 버튼 추가\n- A PSD without a CSV now imports as a single PSD\n- CSV 없는 PSD도 단일 PSD로 가져오기\n- Work stage order: C001_lo → C001_gen switched automatically\n- 작업 단계 순서: C001_lo → C001_gen 자동 전환"
+  "notes": "- Mac Clip Studio CSVs (Shift_JIS, Korean names lost) now link tracks and cels\n- 맥 클립스튜디오 CSV(Shift_JIS, 한글 이름 손실)도 트랙·셀 연결\n- Fixed CSV read error / wrong cel from the ○ timesheet mark\n- 타임시트 ○ 기호로 인한 CSV 읽기 오류·셀 오류 수정\n- Compact error list in the results window\n- 결과 창 오류 목록 크기 정리"
 }
