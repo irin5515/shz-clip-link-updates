@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "productId": "shz-time-sheet-script",
+  "version": "0.3.0",
+  "channel": "beta",
+  "publishedAt": "2026-12-31",
+  "downloadUrl": "https://studiohanzan.gumroad.com/l/shz-time-sheet-script",
+  "notes": "- First public beta\n- 첫 공개 베타\n- Builds cut comps from .tdts timesheets and PNG cels, many cuts at once\n- .tdts 타임시트와 PNG 셀로 여러 컷 한꺼번에 조립\n- Updates built cuts in place when sheets or PNGs change\n- 시트나 PNG가 바뀌면 조립한 컷 자동 갱신"
+}
